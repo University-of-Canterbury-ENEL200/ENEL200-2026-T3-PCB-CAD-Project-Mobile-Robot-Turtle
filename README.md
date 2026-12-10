@@ -16,9 +16,9 @@ The purpose of this project was to design and implement a mobile turtle robot th
 
 ## Hardware
 - Board: Arduino Uno
-- Motors: 2 × DC gearbox (TT) motors, 200 RPM (3-6 V DC)
-- Sensors: ultrasonic sensor
-- Buzzer: Active
+- Actuators: 2 × DC gearbox (TT) motors, 200 RPM (3-6 V DC)
+- Sensors: Ultrasonic sensor, SPST Rocker Switch (12V Battery Pack)
+- Display & Indicators: Active Buzzer Module
 - Power: 6 × AA alkaline batteries (9 V pack) with a rocker on/off switch
 
 ## Software
